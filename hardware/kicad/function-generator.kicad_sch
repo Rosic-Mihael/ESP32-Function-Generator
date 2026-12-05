@@ -5,7 +5,7 @@
 	(uuid "8a5ad96c-b336-400d-b348-16c361a7eba4")
 	(paper "A4")
 	(title_block
-		(title "ESP32-Function-Generator")
+		(title "ESP32-Function-Generator Schematic")
 		(date "12/2026")
 		(company "V 1.0 ")
 	)

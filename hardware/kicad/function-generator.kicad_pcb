@@ -7,6 +7,10 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "ESP32-Function-Generator Layout")
+		(date "12/2026")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -89,7 +93,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -130,13 +133,13 @@
 	(footprint "Capacitor_THT:CP_Radial_Tantal_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "2f4d9d7b-745f-4dc7-adde-7500bbe39fe2")
-		(at 113.6 117.405113 90)
+		(at 115 117.405113 90)
 		(descr "CP, Radial_Tantal series, Radial, pin pitch=2.50mm, diameter=5.0mm, height=10mm, Tantal Electrolytic Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/TANTAL-TB-Serie%23.pdf")
 		(tags "CP Radial_Tantal series Radial pin pitch 2.50mm diameter 5.0mm height 10mm Tantal Electrolytic Capacitor")
 		(property "Reference" "C1"
-			(at 1.155113 -3.85 90)
+			(at 4.905113 -0.1 180)
 			(layer "F.SilkS")
-			(uuid "1e5178d7-4ebe-47e3-a040-59dabb1f072e")
+			(uuid "e4536f53-c038-4c05-bc5b-11e1ffa0b5ff")
 			(effects
 				(font
 					(size 1 1)
@@ -147,7 +150,7 @@
 		(property "Value" "6.8n"
 			(at 1.205113 -1.85 90)
 			(layer "F.Fab")
-			(uuid "df5eb2b6-94c6-4e6d-88a1-c6935fa7b472")
+			(uuid "e1211091-f43d-4738-9736-5a9bc3209c96")
 			(effects
 				(font
 					(size 1 1)
@@ -159,7 +162,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4faa19c0-022f-41d7-af15-7e69c16681dd")
+			(uuid "65cd828d-366f-4a79-ae69-bdf76fa15567")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -170,7 +173,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9b4d18c3-8370-4cde-b51c-bbee7b8ef3f4")
+			(uuid "38471fa5-b437-4e26-9acf-e67e842b5f3a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -322,13 +325,13 @@
 	(footprint "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
 		(layer "F.Cu")
 		(uuid "36049a54-5cfa-4980-84fe-bb0b6804a2aa")
-		(at 112.7 132.8)
+		(at 115 132.8)
 		(descr "terminal block MaiXu MX126-5.0-02P, 2 pins, pitch 5mm, size 10.5x7.8mm, drill diameter 1.3mm, pad diameter 2.8mm, https://www.lcsc.com/datasheet/lcsc_datasheet_2309150913_MAX-MX126-5-0-03P-GN01-Cu-S-A_C5188435.pdf")
 		(tags "THT terminal block MaiXu MX126-5.0-02P pitch 5mm size 10.5x7.8mm drill 1.3mm pad 2.8mm")
 		(property "Reference" "J1"
-			(at 2.25 -5.12 0)
+			(at 2.3 -6.3 0)
 			(layer "F.SilkS")
-			(uuid "c10f5e18-3445-4e1c-976d-073f8b614827")
+			(uuid "eb665008-e428-4c4b-8c56-1db0b1446088")
 			(effects
 				(font
 					(size 1 1)
@@ -337,9 +340,9 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 3.8 4.2 0)
+			(at 3.55 -5.05 0)
 			(layer "F.Fab")
-			(uuid "00328496-4f3c-49c8-b2c7-e4682a016b52")
+			(uuid "587303e0-921b-41de-8e6f-8f2c8ba8dbf4")
 			(effects
 				(font
 					(size 1 1)
@@ -351,7 +354,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b581ca7b-3a17-46af-a33c-856ca09ddf49")
+			(uuid "788c7c75-bbe4-4142-a666-79f5730de0dd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -362,7 +365,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b5803cce-1765-444d-85cc-cef597369304")
+			(uuid "4cdc612c-5a10-4564-bade-16d73d8a3f0a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -699,7 +702,7 @@
 			(uuid "f61125b0-e2d1-440f-8db6-d3d06612b2cb")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.25 2.65 0)
+			(at 2.55 -0.8 0)
 			(layer "F.Fab")
 			(uuid "ddb9c8a8-8936-4e69-90a6-91d54ab04e3c")
 			(effects
@@ -733,7 +736,7 @@
 			(uuid "48ec6e71-fbdb-49f2-83f6-42e9eb3151eb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock.3dshapes/TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -748,13 +751,13 @@
 	(footprint "Capacitor_THT:CP_Radial_Tantal_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "7c8b03ee-3e28-4255-9112-3bf6e60f0365")
-		(at 120 124 -90)
+		(at 120 123.25 -90)
 		(descr "CP, Radial_Tantal series, Radial, pin pitch=2.50mm, diameter=5.0mm, height=10mm, Tantal Electrolytic Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/TANTAL-TB-Serie%23.pdf")
 		(tags "CP Radial_Tantal series Radial pin pitch 2.50mm diameter 5.0mm height 10mm Tantal Electrolytic Capacitor")
 		(property "Reference" "C2"
-			(at 1 5 270)
+			(at -1.5 2.75 0)
 			(layer "F.SilkS")
-			(uuid "d729d2eb-70bd-4d52-afe1-6df0343a4cb0")
+			(uuid "85ea8183-1e1e-428d-b2b1-cfddc39f8cc7")
 			(effects
 				(font
 					(size 1 1)
@@ -765,7 +768,7 @@
 		(property "Value" "100n"
 			(at -1.3125 4.25 90)
 			(layer "F.Fab")
-			(uuid "645e9652-663f-4979-8d2d-9e9ab1c55bdd")
+			(uuid "d8dbe9e9-fdbe-49a8-a6b8-71c44739ac04")
 			(effects
 				(font
 					(size 1 1)
@@ -777,7 +780,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "72e545dd-2bb6-454f-8b6b-d9d2a83f84a9")
+			(uuid "0aef9c6c-59bd-4724-b682-6a92134dcb3e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -788,7 +791,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1b1ee7d2-93b5-4ccb-9cc9-9f4d6489de26")
+			(uuid "8c3d005f-1c7c-4ee3-9966-053a7194fba6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -944,9 +947,9 @@
 		(descr "ESP32-DevKitC: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/hw-reference/esp32/get-started-devkitc.html")
 		(tags "ESP32")
 		(property "Reference" "U1"
-			(at 12.7 -2.1 0)
+			(at -3.15 -0.03 0)
 			(layer "F.SilkS")
-			(uuid "552ce943-8321-4652-b482-1574bafe0ec6")
+			(uuid "aadb31af-de1c-4f89-8ec4-369ca17f9d5b")
 			(effects
 				(font
 					(size 1 1)
@@ -957,7 +960,7 @@
 		(property "Value" "ESP32-DevKitC"
 			(at 12.7 24.13 90)
 			(layer "F.SilkS")
-			(uuid "fa5348f0-3244-4efc-9b68-f740d0bf9e52")
+			(uuid "d75455e7-4e39-4aec-ae02-510b2ea541d9")
 			(effects
 				(font
 					(size 1 1)
@@ -969,7 +972,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4adac550-b489-4264-bc46-d3dd51aa134d")
+			(uuid "8f74f1a0-b9cd-4e76-93d2-afbd1f1cf52a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -980,7 +983,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c19f26e4-51d6-4f79-8388-b5e72db74037")
+			(uuid "fa8984a4-9d6a-4339-8bc1-cb7789de4a32")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2085,17 +2088,28 @@
 			(uuid "d7d1577c-d361-426f-b27c-34e00ba3f17f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/ESP32.3dshapes/ESP32-DEVKITC-32E.step"
+			(offset
+				(xyz 12.75 -22.75 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b39c9c0b-2b15-4104-8e3f-d87d6a4ca277")
-		(at 119 118.62 90)
+		(at 120 119.75 90)
 		(descr "Resistor, Axial_DIN0309 series, Axial, Horizontal, pin pitch=12.7mm, 0.5W = 1/2W, length*diameter=9*3.2mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0309 series Axial Horizontal pin pitch 12.7mm 0.5W = 1/2W length 9mm diameter 3.2mm")
 		(property "Reference" "R1"
-			(at 6.35 -2.72 90)
+			(at 14.87 0 0)
 			(layer "F.SilkS")
-			(uuid "59b661b4-34f8-478e-9e14-79ce9442a49c")
+			(uuid "89a89e43-6519-48f1-a08e-072031c272ce")
 			(effects
 				(font
 					(size 1 1)
@@ -2106,7 +2120,7 @@
 		(property "Value" "1k"
 			(at 6.35 2.72 90)
 			(layer "F.Fab")
-			(uuid "5ce42d77-2968-4508-a78c-224e06fc5078")
+			(uuid "f27d6a1d-3629-45a5-aefd-23fedc087bf9")
 			(effects
 				(font
 					(size 1 1)
@@ -2118,7 +2132,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "24879e10-f65b-4b19-a9d6-0f03736a2005")
+			(uuid "67f6db3d-0a30-428f-a92c-7a134ab44a60")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2129,7 +2143,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0c9691f2-b833-4fb0-bf3d-3fca7713e767")
+			(uuid "380ba04c-a386-4ac4-aae9-36e85b57fc50")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2286,7 +2300,7 @@
 		(property "Reference" "U2"
 			(at 0 2 0)
 			(layer "B.SilkS")
-			(uuid "ab9df041-3c56-45af-8ea4-d8941e67074a")
+			(uuid "c9e17fb4-90a7-4979-b6b2-483ab2efd937")
 			(effects
 				(font
 					(size 1 1)
@@ -2298,7 +2312,7 @@
 		(property "Value" "LM358_DFN"
 			(at 0 -2 0)
 			(layer "B.Fab")
-			(uuid "468e8226-12f6-4e0c-a586-a45a1c743910")
+			(uuid "b1864993-4edd-417d-801e-8977703ea03f")
 			(effects
 				(font
 					(size 1 1)
@@ -2312,7 +2326,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a212c35c-8b77-4ede-825e-4f97e6fba83c")
+			(uuid "a0bfdce9-ac4f-4e46-accc-1669ed7cf46f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2326,7 +2340,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "35310023-d2db-429f-ab53-4dc01f1a2069")
+			(uuid "26758a03-de4f-434d-8f0d-fd857b1ae520")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2586,7 +2600,7 @@
 		)
 	)
 	(gr_rect
-		(start 108.75 82.75)
+		(start 111 88.75)
 		(end 152.25 137.5)
 		(stroke
 			(width 0.05)
@@ -2596,8 +2610,8 @@
 		(layer "Edge.Cuts")
 		(uuid "37a4cff6-407e-4317-84d5-356ef96cad09")
 	)
-	(gr_text "Mihael Rosic\n12/2026\nVersion 1.0 / Revision 1.0"
-		(at 113.75 83.25 90)
+	(gr_text "Mihael Rosic\n12/2026\nVer 1.0 / Rev 1.0"
+		(at 116.25 89.25 90)
 		(layer "B.Cu")
 		(uuid "f819bae8-1bf7-4737-92e2-7663b1a5f7c8")
 		(effects
@@ -2610,20 +2624,28 @@
 		)
 	)
 	(segment
-		(start 113.45 124.75)
-		(end 113 124.3)
+		(start 115 117.405113)
+		(end 117.344887 119.75)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(U2A-+)")
-		(uuid "0020ebc3-4af2-4300-b7da-a1292d16ee1f")
+		(uuid "0a68959e-19cf-4975-a5c7-d517f27f869b")
 	)
 	(segment
-		(start 113 124.3)
-		(end 113 118.005113)
+		(start 117.344887 119.75)
+		(end 120 119.75)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(U2A-+)")
-		(uuid "4965ca1c-58ec-453d-ab8d-c3ece75f84b8")
+		(uuid "1e492375-15d6-4326-a2ed-76c7c8cfb68a")
+	)
+	(segment
+		(start 112.75 124.05)
+		(end 112.75 119.655113)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "Net-(U2A-+)")
+		(uuid "2f8decb1-1c89-4646-bb9e-1bc7cc84a357")
 	)
 	(segment
 		(start 114.1 124.75)
@@ -2631,39 +2653,23 @@
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(U2A-+)")
-		(uuid "4f50eff8-9497-482d-9797-e2ec9fde381c")
+		(uuid "87d34202-6fad-4fac-b7f8-934b64d5daa0")
 	)
 	(segment
-		(start 113.6 117.405113)
-		(end 114.814887 118.62)
+		(start 112.75 119.655113)
+		(end 115 117.405113)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(U2A-+)")
-		(uuid "77e6f6d0-db35-4ca8-9012-21386507b069")
+		(uuid "ccc6166a-b207-4e78-b70e-8f0edd592a14")
 	)
 	(segment
-		(start 114.814887 118.62)
-		(end 119 118.62)
+		(start 113.45 124.75)
+		(end 112.75 124.05)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(U2A-+)")
-		(uuid "9dade3d7-3a63-4bb9-8f21-fd56651c88d2")
-	)
-	(segment
-		(start 113 118.005113)
-		(end 113.6 117.405113)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "Net-(U2A-+)")
-		(uuid "b89c21cc-a57c-4214-a120-acb1113eae00")
-	)
-	(segment
-		(start 119.5 123.5)
-		(end 120 124)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "00fbe3c2-e80b-48bb-9d6a-3a66ac855276")
+		(uuid "da45fcd4-9e96-48a8-aa59-324a086c7b35")
 	)
 	(segment
 		(start 115 125)
@@ -2674,6 +2680,22 @@
 		(uuid "03037707-2418-437e-ad47-412f30680665")
 	)
 	(segment
+		(start 120 131.75)
+		(end 120 132.8)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "037c6770-80d5-4d10-a338-301a473102d3")
+	)
+	(segment
+		(start 120 123.25)
+		(end 120.05 123.3)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "06949a4b-cb24-4f84-903f-4e848cf7272f")
+	)
+	(segment
 		(start 115 124.55)
 		(end 114.7 124.25)
 		(width 0.3)
@@ -2682,12 +2704,12 @@
 		(uuid "10dfbf61-a99b-46e7-9014-77cecdc2f875")
 	)
 	(segment
-		(start 115 123.9)
-		(end 115.4 123.5)
+		(start 132.52 123.3)
+		(end 150.3 105.52)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "15db7740-189b-41af-ad03-e9f2d4e8bdf3")
+		(uuid "1f6709b8-7886-4354-8345-394153eb05bf")
 	)
 	(segment
 		(start 148.25 103.47)
@@ -2698,84 +2720,76 @@
 		(uuid "286de73e-faf4-4856-9172-6df8d1cefea6")
 	)
 	(segment
-		(start 115.4 123.5)
-		(end 119.5 123.5)
+		(start 115.65 123.25)
+		(end 120 123.25)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "334f348a-8d72-4614-a55c-0ec17d4bc987")
+		(uuid "2eafc814-1d21-44f0-8eaf-a56ca5ee7a8d")
 	)
 	(segment
-		(start 118.905113 114.905113)
-		(end 120.5 116.5)
+		(start 119.405113 114.905113)
+		(end 121.75 117.25)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "379a8cb9-6d6f-4132-a627-fbbc15fa34a7")
+		(uuid "2fe12046-14a5-435e-92c8-23f29a5a3530")
 	)
 	(segment
-		(start 120 124)
-		(end 123.7 124)
+		(start 115 123.9)
+		(end 115.65 123.25)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "3ea6fd6f-9c04-464d-9965-832b1df326f9")
+		(uuid "61f3ab07-e0d1-4599-9ae7-6852741ccc14")
 	)
 	(segment
-		(start 120.5 123.5)
-		(end 120 124)
+		(start 115 125)
+		(end 115 126.75)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "41a70e76-1840-4746-a833-5910d8f4be21")
+		(uuid "6852b71a-feb4-4acd-b509-ffb487a83fc3")
 	)
 	(segment
-		(start 113.6 114.905113)
-		(end 118.905113 114.905113)
+		(start 120.05 123.3)
+		(end 132.52 123.3)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "47fe68cd-0f21-474b-8cde-c208b69c2056")
+		(uuid "7063ce9b-1718-464b-8ed9-2851f54fba0d")
 	)
 	(segment
-		(start 120.5 116.5)
-		(end 120.5 123.5)
+		(start 115 126.75)
+		(end 120 131.75)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "4d1136e5-2392-4d9f-ac32-936e78cbf849")
+		(uuid "76d6dbbe-ba88-4101-9305-1958df07a600")
 	)
 	(segment
-		(start 115 130.1)
-		(end 117.7 132.8)
+		(start 121.75 121.5)
+		(end 120 123.25)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "51c87268-bcb7-4c2e-83a4-f27d97d1e4b6")
+		(uuid "8a37ea20-d3ae-498c-a0f1-c398f1294afb")
 	)
 	(segment
-		(start 132.52 123.3)
-		(end 150.3 105.52)
+		(start 115 125)
+		(end 115 123.9)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "5aefbba2-a970-46c6-8142-acad3325e44d")
+		(uuid "8ff3f274-3599-4d10-bbdb-05b8ed5b88de")
 	)
 	(segment
-		(start 124.4 123.3)
-		(end 124.9 123.3)
+		(start 115 114.905113)
+		(end 119.405113 114.905113)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "795e84d0-cfc1-4cbf-a608-97c67636fab7")
-	)
-	(segment
-		(start 123.7 124)
-		(end 124.4 123.3)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "9247244d-7798-42df-bd75-eb4859507e8f")
+		(uuid "98240968-6178-434c-ade8-697669408d2f")
 	)
 	(segment
 		(start 114.7 124.25)
@@ -2786,20 +2800,20 @@
 		(uuid "af8f91db-29e5-4596-ba24-3ed75586453f")
 	)
 	(segment
-		(start 124.9 123.3)
-		(end 132.52 123.3)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "b1a97b76-6619-4b58-90c6-d3f15fa43ec7")
-	)
-	(segment
 		(start 148.25 92.33)
 		(end 150.3 90.28)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "c7e852d0-0bc7-40aa-adcf-3684dc48983b")
+	)
+	(segment
+		(start 121.75 117.25)
+		(end 121.75 121.5)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "da58dc57-a591-4776-9325-c37d7be49520")
 	)
 	(segment
 		(start 150.3 105.52)
@@ -2810,116 +2824,84 @@
 		(uuid "f1abfde6-912b-415b-8ffa-92ff885f0df6")
 	)
 	(segment
-		(start 115 125)
-		(end 115 130.1)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "f8f825ec-a2ea-4783-8749-b930cd811bef")
-	)
-	(segment
-		(start 115 125)
-		(end 115 123.9)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "f989f121-bfb3-472d-a2c7-dbda32d0aa89")
-	)
-	(segment
 		(start 114.1 125.75)
-		(end 112.7 127.15)
-		(width 0.3)
+		(end 114.1 131.9)
+		(width 0.4)
 		(layer "B.Cu")
 		(net "Net-(J1-Pin_1)")
-		(uuid "23752837-dee9-4da6-bca1-7b6a9ff92559")
+		(uuid "242889c8-e611-48cc-ba6a-b2f701ba1e5c")
 	)
 	(segment
-		(start 112.7 127.15)
-		(end 112.7 132.8)
-		(width 0.3)
+		(start 114.1 131.9)
+		(end 115 132.8)
+		(width 0.4)
 		(layer "B.Cu")
 		(net "Net-(J1-Pin_1)")
-		(uuid "2884452b-c49d-49f5-a4c6-d8bd65cd8632")
+		(uuid "c1aa7556-4da8-4112-a78e-9de69463b16a")
 	)
 	(segment
 		(start 114.1 125.75)
 		(end 114.1 125.25)
-		(width 0.3)
+		(width 0.4)
 		(layer "B.Cu")
 		(net "Net-(J1-Pin_1)")
 		(uuid "f4ac898f-a8e3-4443-b5f9-4efc159eab91")
 	)
 	(segment
-		(start 119 105.98)
-		(end 119 105.92)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "Net-(U1-DAC_1{slash}ADC2_CH8{slash}GPIO25)")
-		(uuid "0927d966-9d9a-4aa7-b77d-a28c84bc2cdf")
-	)
-	(segment
-		(start 124.3 110.6)
-		(end 119.62 105.92)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "Net-(U1-DAC_1{slash}ADC2_CH8{slash}GPIO25)")
-		(uuid "2d72c498-1f9b-4a82-8ba8-f0a326e2eae3")
-	)
-	(segment
-		(start 119.62 105.92)
-		(end 119 105.92)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "Net-(U1-DAC_1{slash}ADC2_CH8{slash}GPIO25)")
-		(uuid "31c2ea3e-03d3-4d51-bbb0-dae100a5e20b")
-	)
-	(segment
-		(start 124.9 110.6)
-		(end 124.3 110.6)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "Net-(U1-DAC_1{slash}ADC2_CH8{slash}GPIO25)")
-		(uuid "fc92e5fd-7a06-491b-869f-facde729eef3")
-	)
-	(segment
-		(start 122.2 128.7)
-		(end 122.2 133.3)
-		(width 0.5)
+		(start 120 125.75)
+		(end 122.2 127.95)
+		(width 0.4)
 		(layer "B.Cu")
 		(net "Net-(U1-5V)")
-		(uuid "2c443e3f-cae0-46cd-a14e-d2518edf4f85")
+		(uuid "00a9b697-14ca-48de-baba-ced37dcb1687")
 	)
 	(segment
 		(start 115.9 125.75)
-		(end 119.25 125.75)
-		(width 0.3)
+		(end 120 125.75)
+		(width 0.4)
 		(layer "B.Cu")
 		(net "Net-(U1-5V)")
-		(uuid "2e1c55bd-bdfa-4f10-963a-420d1727780e")
-	)
-	(segment
-		(start 119.25 125.75)
-		(end 120 126.5)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "Net-(U1-5V)")
-		(uuid "3b86618a-528f-4b1c-a032-69ffea90e3d3")
+		(uuid "261cae91-85a1-48bd-9965-2bd7e40ca73a")
 	)
 	(segment
 		(start 122.2 133.3)
 		(end 124.9 136)
-		(width 0.5)
+		(width 0.4)
 		(layer "B.Cu")
 		(net "Net-(U1-5V)")
-		(uuid "400a5186-2672-4ece-83a2-c7266920f031")
+		(uuid "b1eaec8f-71b5-4738-82db-41942d759f3e")
 	)
 	(segment
-		(start 120 126.5)
-		(end 122.2 128.7)
-		(width 0.5)
+		(start 122.2 127.95)
+		(end 122.2 133.3)
+		(width 0.4)
 		(layer "B.Cu")
 		(net "Net-(U1-5V)")
-		(uuid "63586a22-e5a4-4fbd-9a99-c9925f4e135c")
+		(uuid "c0d5960b-62d2-4ad7-b140-0a9251ea07c8")
+	)
+	(segment
+		(start 124.1 110.6)
+		(end 120.55 107.05)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "Net-(U1-DAC_1{slash}ADC2_CH8{slash}GPIO25)")
+		(uuid "21829565-1759-4bd6-b8f9-e2820ab48397")
+	)
+	(segment
+		(start 124.9 110.6)
+		(end 124.1 110.6)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "Net-(U1-DAC_1{slash}ADC2_CH8{slash}GPIO25)")
+		(uuid "8d133e65-8f61-4a12-ac13-d5e00e87cb9c")
+	)
+	(segment
+		(start 120.55 107.05)
+		(end 120 107.05)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "Net-(U1-DAC_1{slash}ADC2_CH8{slash}GPIO25)")
+		(uuid "fd944b9a-26a0-4c46-a5e2-a6acfb5fad20")
 	)
 	(embedded_fonts no)
 )
