@@ -2088,9 +2088,9 @@
 			(uuid "d7d1577c-d361-426f-b27c-34e00ba3f17f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/ESP32.3dshapes/ESP32-DEVKITC-32E.step"
+		(model "${KICAD10_3RD_PARTY}/3dmodels/com_github_espressif_kicad-libraries/espressif.3dshapes/ESP32-DEVKITC-32E.step"
 			(offset
-				(xyz 12.75 -22.75 0)
+				(xyz 12.7 -22.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -3127,20 +3127,36 @@
 		(uuid "ae7bac15-15d8-4974-af42-57c33d97076b")
 	)
 	(segment
-		(start 116.764596 127.871367)
-		(end 124.893229 136)
+		(start 124 136)
+		(end 124.9 136)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "Net-(U1-5V)")
-		(uuid "2d1367c9-abf5-49fc-b632-ea30a66d092a")
+		(uuid "24e3347a-29a9-470e-9b2b-a38cb97bc2de")
 	)
 	(segment
 		(start 116.764596 126.389095)
-		(end 116.764596 127.871367)
+		(end 116.889095 126.389095)
 		(width 0.5)
 		(layer "B.Cu")
 		(net "Net-(U1-5V)")
-		(uuid "65256570-6944-412c-b89e-af8235f6cad4")
+		(uuid "6088ce2c-fd74-4203-8a43-5250a2ccfc03")
+	)
+	(segment
+		(start 121.25 133.25)
+		(end 124 136)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(U1-5V)")
+		(uuid "658e5766-e262-4ffa-beb9-08967a7faa0c")
+	)
+	(segment
+		(start 116.889095 126.389095)
+		(end 121.25 130.75)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(U1-5V)")
+		(uuid "7309ba67-fb77-4cef-a51c-4d889f8d7157")
 	)
 	(segment
 		(start 114.4 126.697176)
@@ -3151,20 +3167,20 @@
 		(uuid "c3d29fa2-6c06-45fb-a73c-a0122b1d3852")
 	)
 	(segment
-		(start 124.893229 136)
-		(end 124.9 136)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(U1-5V)")
-		(uuid "cbffb798-232c-48d5-af65-7354c47fbbca")
-	)
-	(segment
 		(start 116.456515 126.697176)
 		(end 116.764596 126.389095)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(U1-5V)")
 		(uuid "d25c2982-c670-4d7f-9c0e-659989ec7a23")
+	)
+	(segment
+		(start 121.25 130.75)
+		(end 121.25 133.25)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(U1-5V)")
+		(uuid "da776448-710f-40e4-b2cc-ef37169d7621")
 	)
 	(segment
 		(start 124.9 110.6)

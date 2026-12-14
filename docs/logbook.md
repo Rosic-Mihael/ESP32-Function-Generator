@@ -77,4 +77,45 @@
 - Draw the KiCad schematic with R and C on pin headers.
 
 ### Time spent
-4 hours
+4 hours.
+
+
+
+
+
+## 14.12.2026
+### Work completed
+- Built and tested the analog circuit on a breadboard:
+  - ESP32 DAC output (GPIO25)
+  - RC low-pass filter (1 kΩ, 6.8 nF)
+  - Op-amp buffer (LM35 THT) with 10kΩ pull down
+- Successfully tested the complete signal path from the ESP32 DAC through the RC filter and op-amp to the output.
+- Programmed the ESP32 to generate a sine wave using a 64-entry lookup table and `dacWrite()`, with the help of AI and research
+- Tested the output with an oscilloscope at three measurement points:
+  - Directly at the DAC output (GPIO25)
+  - After the RC low-pass filter
+  - At the op-amp output
+- Performed measurements at target frequencies of 100 Hz, 500 Hz and 1,000 Hz.
+- Captured a total of 9 oscilloscope screenshots documenting the measurements.
+- Confirmed that the analog circuit works as intended and that the signal passes through all stages.
+
+### Problems
+- Without DMA, the software-based DAC update loop reaches its practical frequency limit at approximately 860 Hz.
+- While 100 Hz and 500 Hz could be generated successfully, the measured output at a target frequency of 1,000 Hz remained at approximately 860 Hz.
+- The limitation is caused by the execution speed of the software-based sampling loop using `micros()` and `dacWrite()`, rather than the analog circuit.
+- DMA-based signal generation is therefore required to achieve higher and more reliable output frequencies.
+
+### Next steps
+- Implement DMA-based DAC output using the ESP32's I2S peripheral.
+- Verify the output frequency and waveform at higher frequencies.
+- Finalize the KiCad PCB design.
+- Manufacture the PCB and prepare for testing.
+
+### What I learned
+- How to generate a sine wave using the ESP32's internal DAC and a lookup table.
+- How the sampling rate and number of samples per period determine the output frequency.
+- How to measure and evaluate signals at different stages of an analog circuit using an oscilloscope.
+- Why software-based DAC updates have practical timing limitations and how DMA can overcome them.
+
+### Time spent
+4 hours.
